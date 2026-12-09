@@ -1,0 +1,49 @@
+{
+  "source_checkpoint": "cnn_best.pt",
+  "model_name": "cnn",
+  "input_feature": "logmel",
+  "input_shape": [
+    "batch",
+    64,
+    188
+  ],
+  "val_accuracy": 0.8188319427890346,
+  "label_mapping": {
+    "id2label": {
+      "0": "en",
+      "1": "fr",
+      "2": "de",
+      "3": "es"
+    },
+    "label2id": {
+      "en": 0,
+      "fr": 1,
+      "de": 2,
+      "es": 3
+    },
+    "languages": {
+      "en": "English",
+      "fr": "French",
+      "de": "German",
+      "es": "Spanish"
+    }
+  },
+  "feature_config": {
+    "sample_rate": 16000,
+    "duration": 3.0,
+    "num_samples": 48000,
+    "n_fft": 1024,
+    "hop_length": 256,
+    "n_mels": 64,
+    "n_mfcc": 40,
+    "fmin": 20.0,
+    "fmax": 8000.0,
+    "n_frames": 188,
+    "trim_top_db": 30,
+    "normalization": "peak"
+  },
+  "format": "onnx",
+  "path": "best_lid_model.onnx",
+  "max_abs_prob_diff": 2.4139881134033203e-06,
+  "argmax_agreement": 1.0
+}

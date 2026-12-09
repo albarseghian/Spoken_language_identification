@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+outputs/run.log
+outputs/full_run_stdout.log
+.~lock.*#
+*.odg
+1st page.odt
+outputs/presentation/1st page.odt

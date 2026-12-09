@@ -1,0 +1,6 @@
+model,input,accuracy,macro_precision,macro_recall,macro_f1,latency_model_ms,latency_features_ms,latency_total_ms,n_parameters,key,artifact,best_epoch,val_accuracy
+Random Forest,MFCC stats (480),0.3621,0.3704,0.3553,0.3514,119.8131,6.5714,126.3844,,rf,baseline_rf.joblib,,
+SVM (RBF),MFCC stats (480),0.4605,0.4696,0.4528,0.4530,5.6801,6.5714,12.2515,,svm,baseline_svm.joblib,,
+2D-CNN,log-Mel (64x188),0.7704,0.7847,0.7634,0.7675,0.8474,18.5289,19.3763,1355204.0000,cnn,cnn_best.pt,62.0000,0.8188
+BiGRU-Attn,MFCC+Δ+ΔΔ (120x188),0.6938,0.7008,0.6899,0.6908,4.2975,6.5714,10.8688,1152452.0000,bigru,bigru_best.pt,12.0000,0.7449
+2D-CNN [ONNX-CPU],logmel,0.7704,0.7847,0.7634,0.7675,6.3513,,,,onnx,best_lid_model.onnx,,

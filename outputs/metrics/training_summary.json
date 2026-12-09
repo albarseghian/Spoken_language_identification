@@ -1,0 +1,136 @@
+{
+  "baseline": {
+    "feature": "MFCC(+delta,+delta2) summary stats (mean/std/min/max) - 480 dims",
+    "models": {
+      "rf": {
+        "val_accuracy": 0.3563766388557807,
+        "fit_seconds": 14.951085567474365,
+        "params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": "balanced",
+          "criterion": "gini",
+          "max_depth": null,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 500,
+          "n_jobs": -1,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        }
+      },
+      "svm": {
+        "val_accuracy": 0.4636471990464839,
+        "fit_seconds": 163.32499718666077,
+        "params": {
+          "cv": 5,
+          "ensemble": false,
+          "estimator__C": 10.0,
+          "estimator__break_ties": false,
+          "estimator__cache_size": 200,
+          "estimator__class_weight": "balanced",
+          "estimator__coef0": 0.0,
+          "estimator__decision_function_shape": "ovr",
+          "estimator__degree": 3,
+          "estimator__gamma": "scale",
+          "estimator__kernel": "rbf",
+          "estimator__max_iter": -1,
+          "estimator__probability": "deprecated",
+          "estimator__random_state": 42,
+          "estimator__shrinking": true,
+          "estimator__tol": 0.001,
+          "estimator__verbose": false,
+          "estimator": "SVC(C=10.0, class_weight='balanced', random_state=42)",
+          "method": "sigmoid",
+          "n_jobs": null
+        }
+      }
+    },
+    "best_baseline": "svm",
+    "label_mapping": {
+      "id2label": {
+        "0": "en",
+        "1": "fr",
+        "2": "de",
+        "3": "es"
+      },
+      "label2id": {
+        "en": 0,
+        "fr": 1,
+        "de": 2,
+        "es": 3
+      },
+      "languages": {
+        "en": "English",
+        "fr": "French",
+        "de": "German",
+        "es": "Spanish"
+      }
+    }
+  },
+  "cnn": {
+    "val_accuracy": 0.8188319427890346,
+    "val_loss": 0.719169200887555,
+    "epoch": 62
+  },
+  "bigru": {
+    "val_accuracy": 0.7449344457687723,
+    "val_loss": 0.9317788972615911,
+    "epoch": 12
+  },
+  "export": {
+    "source_checkpoint": "cnn_best.pt",
+    "model_name": "cnn",
+    "input_feature": "logmel",
+    "input_shape": [
+      "batch",
+      64,
+      188
+    ],
+    "val_accuracy": 0.8188319427890346,
+    "label_mapping": {
+      "id2label": {
+        "0": "en",
+        "1": "fr",
+        "2": "de",
+        "3": "es"
+      },
+      "label2id": {
+        "en": 0,
+        "fr": 1,
+        "de": 2,
+        "es": 3
+      },
+      "languages": {
+        "en": "English",
+        "fr": "French",
+        "de": "German",
+        "es": "Spanish"
+      }
+    },
+    "feature_config": {
+      "sample_rate": 16000,
+      "duration": 3.0,
+      "num_samples": 48000,
+      "n_fft": 1024,
+      "hop_length": 256,
+      "n_mels": 64,
+      "n_mfcc": 40,
+      "fmin": 20.0,
+      "fmax": 8000.0,
+      "n_frames": 188,
+      "trim_top_db": 30,
+      "normalization": "peak"
+    },
+    "format": "onnx",
+    "path": "best_lid_model.onnx"
+  }
+}

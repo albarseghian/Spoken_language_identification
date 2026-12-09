@@ -1,0 +1,24 @@
+{
+  "train_speakers": 411,
+  "val_speakers": 90,
+  "test_speakers": 93,
+  "train&val": 0,
+  "train&test": 0,
+  "val&test": 0,
+  "speaker_disjoint": true,
+  "clips_per_split": {
+    "train": 3776,
+    "val": 839,
+    "test": 823
+  },
+  "segments_per_split": {
+    "train": 9326,
+    "val": 839,
+    "test": 823
+  },
+  "clip_ratio": {
+    "train": 0.694,
+    "val": 0.154,
+    "test": 0.151
+  }
+}

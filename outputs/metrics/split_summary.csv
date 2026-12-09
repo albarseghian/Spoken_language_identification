@@ -1,0 +1,13 @@
+split,language,segments,speakers,clips
+test,de,210,18,210
+test,en,214,47,214
+test,es,176,12,176
+test,fr,223,27,223
+train,de,2240,82,995
+train,en,2473,196,1041
+train,es,2163,71,758
+train,fr,2450,96,982
+val,de,217,19,217
+val,en,245,42,245
+val,es,170,13,170
+val,fr,207,20,207
